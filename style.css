@@ -1,6 +1,4 @@
-  <style>
-        <style>
-        /* ===== RÉINITIALISATION (Reset) ===== */
+/* ===== RÉINITIALISATION (Reset) ===== */
         * {
             margin: 0;
             padding: 0;
@@ -13,6 +11,11 @@
             color: #1d1d1f;
             background-color: #5a4bff;
             line-height: 1.6;
+            cursor: url('image/cursor_voiturepng.png'), auto;
+        }
+        
+        * {
+            cursor: url('image/cursor_voiturepng.png'), auto;
         }
 
         .container {
@@ -29,6 +32,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
+            -webkit-backdrop-filter: blur(20px);
             backdrop-filter: blur(20px);
             background-color: rgba(255, 255, 255, 0.8);
         }
@@ -192,7 +196,7 @@
         }
 
         .skill-card:hover {
-            /* TODO MARDI CSS : Ajouter transform: translateY(-8px); */
+            transform: translateY(-8px);
         }
 
         .skill-icon {
@@ -239,7 +243,7 @@
         }
 
         .project-card:hover {
-            /* TODO MARDI CSS : Ajouter transform: translateY(-4px); */
+            transform: translateY(-4px);
         }
 
         .project-card:nth-child(2) {
@@ -288,7 +292,7 @@
         }
 
         .project-link:hover {
-            
+            color: #0071e3;
         }
 
         /* ===== CONTACT SECTION / FORM ===== */
@@ -338,7 +342,8 @@
 
         .form-group input:focus,
         .form-group textarea:focus {
-            
+            outline: none;
+            border-color: #0071e3;
         }
 
         .form-group textarea {
@@ -360,7 +365,7 @@
         }
 
         .submit-button:hover {
-            /* TODO MARDI CSS : Ajouter background-color: #0a84ff; */
+            background-color: #0a84ff;
         }
 
         /* ===== FOOTER ===== */
@@ -410,6 +415,11 @@
             opacity: 0.6;
         }
 
+        .footer-link {
+            color: #0071e3;
+            text-decoration: none;
+        }
+
         .logo_reseaux_sociaux_pro {
             display: inline-flex;
             align-items: center;
@@ -434,22 +444,25 @@
         @media (max-width: 768px) {
             /* TODO MARDI CSS : Navigation - passer à flex-direction: column; gap: 20px; */
             .nav-links {
-                /* TODO MARDI CSS : Ajouter flex-direction: column; gap: 20px; */
+                flex-direction: column;
+                gap: 20px;
             }
 
             /* TODO MARDI CSS : Hero - réduire h1 à 2.5rem */
             .hero h1 {
-                /* TODO MARDI CSS : Ajouter font-size: 2.5rem; padding: 40px 0; */
+                font-size: 2.5rem;
             }
 
             /* TODO MARDI CSS : About - passer en colonne */
             .about-content {
-                /* TODO MARDI CSS : Ajouter flex-direction: column; gap: 40px; */
+                flex-direction: column;
+                gap: 40px;
             }
 
             /* TODO MARDI CSS : Projects - adapter pour mobile */
             .project-card {
-                /* TODO MARDI CSS : Ajouter flex-direction: column !important; gap: 20px; */
+                flex-direction: column !important;
+                gap: 20px;
             }
 
             .project-image {
@@ -458,7 +471,7 @@
 
             /* TODO MARDI CSS : Section padding réduit */
             .about, .skills, .projects, .contact {
-                /* TODO MARDI CSS : Ajouter padding: 80px 0; */
+                padding: 80px 0;
             }
         }
 
@@ -553,4 +566,3 @@
         max-width: 100%;
     }
 }
-    </style>
