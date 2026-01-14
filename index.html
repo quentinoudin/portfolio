@@ -1,85 +1,200 @@
- 
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Portfolio</title>
+    <title>Quentin OUDIN - Développeur Full Stack</title>
     <link rel="stylesheet" href="style.css">
-    <!--Police -->
-    <!--Roboto-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<!--Oswald-->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-  </head>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
 <body>
+    <!-- ===== SPEED CURSOR EFFECT ===== -->
+    <canvas id="speedCursor"></canvas>
+
+    <!-- ===== SCROLL VELOCITY BACKGROUND ===== -->
+    <div class="velocity-bg">
+        <div class="velocity-lines"></div>
+    </div>
 
     <!-- ===== HEADER / NAVIGATION ===== -->
     <header>
         <div class="container">
-            <nav>
-                <div class="logo">
-                    
-                    Quentin OUDIN
+            <nav class="navbar">
+                <div class="logo-brand">
+                    <div class="logo-circle">Q</div>
+                    <span class="logo-text">OUDIN <span class="highlight">Quentin</span></span>
                 </div>
                 <ul class="nav-links">
-                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#home" class="active">Accueil</a></li>
+                    <li><a href="#about">Qui suis-je</a></li>
                     <li><a href="#skills">Compétences</a></li>
                     <li><a href="#projects">Projets</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
+                <div class="header-socials">
+                    <a href="https://github.com/quentinoudin" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                        <img src="image/logo_reseaux_sociaux_pro/github.png" alt="GitHub">
+                    </a>
+                    <a href="https://www.linkedin.com/in/quentinoudin/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <img src="image/logo_reseaux_sociaux_pro/linkedid.png" alt="LinkedIn">
+                    </a>
+                </div>
             </nav>
         </div>
     </header>
 
     <!-- ===== HERO SECTION ===== -->
-    <section class="hero">
+    <section class="hero" id="home">
         <div class="container">
-            <h1>
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="badge-icon">⚡</span>
+                    DISPONIBLE POUR UN STAGE/Alternance 
+                </div>
                 
-                Je suis un développeur web en formation à HETIC @2025 
-            </h1>
-            <p>
+                <h1 class="hero-title">
+                    Développeur<br>
+                    <span class="highlight">Full Stack</span>
+                </h1>
                 
-                Je suis un développeur web passionné par la création d'expériences utilisateur innovantes.
-            </p>
-            <a href="#projects" class="cta-button">Découvrir mes projets</a>
+                <br class="hero-description">
+                    Passionné par le code et l'automobile, je crée des<br>
+                    expériences web performantes avec la précision d'un
+                    moteur de course.</br>
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- ===== ABOUT SECTION ===== -->
     <section class="about" id="about">
         <div class="container">
-            <h2 class="section-title">À propos de moi</h2>
+            <div class="section-header">
+                <span class="section-label">À PROPOS</span>
+                <h2 class="section-title">Qui suis-je?</h2>
+            </div>
             
             <div class="about-content">
-                <div class="about-image">
-                    <img src="image/pp_pro.png" alt="Photo de profil">
-                </div>
-
                 <div class="about-text">
-                    <h2>
-                        
-                        Qui suis-je ?
-                    </h2>
                     <p>
-                        
-                        Je suis un développeur web avec une passion pour le design et la technologie. J'aime créer des sites web qui répondent à un besoin et qui sont à la fois esthétiques et fonctionnels.
+                        Je suis un développeur web passionné, animé par deux moteurs le code et l'automobile
                     </p>
                     <p>
+                        Comme un pilote qui cherche la trajectoire parfaite, je m'efforce de créer des applications web performantes, élégantes et rapides. Chaque ligne de code est écrite avec la précision d'un mécanicien de Formule 1.
+                    </p>
+                    <p>
+                        Ma passion pour le sport automobile m'a appris l'importance du détail, de la persévérance et de l'amélioration continue. Des valeurs que j'applique quotidiennement dans mon métier de développeur.
+                    </p>
+                   
+                </div>
+                <div class="about-image">
+                    <img src="image/pp_pro.png" alt="Photo de Quentin OUDIN">
+            </div>
+        </div>
+    </section>
+
+    
+                <div class="skills-tools">
+                    <div class="tools-header">
+                        <div class="tools-divider"></div>
+                        <span class="tools-title">Outils & Technologies</span>
+                    </div>
+                    <div class="tools-grid">
+                        <span class="tool-badge">Windows</span>
+                        <span class="tool-badge">Linux</span>
+                        <span class="tool-badge">VS code</span>
+                        <span class="tool-badge">Figma</span>
+                        <span class="tool-badge">Git/GitHub</span>
+                        <span class="tool-badge">Microsoft Office</span>
+                        <span class="tool-badge">Google Workspace</span>
+                       
+                    </div>
+                </div>
+            </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+               
+                <h2 class="section-title">Mes Projets</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- PROJECT 1: PIT STOP CHALLENGE -->
+                <div class="project-card">
+                    <div class="project-media">
                         
-Étudiant à HETIC, j'ai choisi le développement web, mais je refuse de rester cloisonné dans la technique pure. Mon cursus me permet d'explorer le marketing digital, l'analyse de données et le design UI/UX.
+                      <video class="project-video" muted><source src="/videos_des_projets/video_pitstop_challenge.mp4" type="video/mp4"></video> 
+                        <div class="project-image" style="background: linear-gradient(135deg, #ff6b6b 0%, #ff5252 100%);"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Pit Stop Challenge</h3>
+                        <p>Site web interactif où les utilisateurs performent un arrêt au stand le plus rapide possible avec la souris. Classement en temps réel et statistiques détaillées.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Chart.js</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-icons">
+                                <a href="https://quentinoudin.github.io/Pitstop/" target="_blank" rel="noopener noreferrer" class="icon-link" title="Voir le projet">👁️</a>
+                                <a href="https://github.com/quentinoudin/Pitstop.git" target="_blank" rel="noopener noreferrer" class="icon-link" title="Code source">📄</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-Cette curiosité n'est pas un hasard : mon objectif est de parler le même langage que les designers et les équipes marketing avec qui je travaille. Je crois fermement que la réussite d'un projet numérique repose sur la synergie entre ces métiers. Comprendre vos contraintes me permet de mieux y répondre techniquement.
+                <!-- PROJECT 2: RENAULT SPORT -->
+                <div class="project-card">
+                    <div class="project-media">
+                        <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Renault Sport</h3>
+                        <p>Encyclopédie numérique présentant l'histoire et les caractéristiques de tous les modèles de voitures Renault Sport produits au fil des années.</p>
+                        <div class="project-tags">
+                            
+                            <span class="tag">Google AI Studio</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-icons">
+                                <a href="https://quentinoudin.github.io/renaultsport" target="_blank" rel="noopener noreferrer" class="icon-link" title="Voir le projet">👁️</a>
+                                <a href="https://github.com/quentinoudin/renaultsport.git" target="_blank" rel="noopener noreferrer" class="icon-link" title="Code source">📄</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-En dehors du code, mon quotidien est rythmé par le sport et ma passion pour l'automobile. J'y retrouve des valeurs que j'applique dans mon travail : la précision mécanique, l'endurance et la volonté de toujours optimiser la performance.
-
-Vous cherchez un développeur capable de voir au-delà des lignes de code ? Discutons-en.                    </p>
+                <!-- PROJECT 3: SITE VITRINE BOULANGERIE -->
+                <div class="project-card" data-category="frontend">
+                    <div class="project-media">
+                        <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Site Vitrine Boulangerie</h3>
+                        <p>Site vitrine professionnel réalisé lors de mon stage de première année. Présentation des produits, localisation et informations de contact de la boulangerie.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Bootstrap</span>
+                        </div>
+                        <div class="project-footer">
+                            <div class="project-icons">
+                                <a href="https://quentinoudin.github.io/boulangerie" target="_blank" rel="noopener noreferrer" class="icon-link" title="Voir le projet">👁️</a>
+                                <a href="https://github.com/quentinoudin/boulangerie.git" target="_blank" rel="noopener noreferrer" class="icon-link" title="Code source">📄</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -88,95 +203,188 @@ Vous cherchez un développeur capable de voir au-delà des lignes de code ? Disc
     <!-- ===== SKILLS SECTION ===== -->
     <section class="skills" id="skills">
         <div class="container">
-            <h2 class="section-title">Mes Compétences</h2>
-            
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-icon">🌐</div>
-                    <h3>HTML</h3>
-                    
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">⚙️</div>
-                    <h3>CSS</h3>
-                    
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">🎨</div>
-                    <h3>JavaScript</h3>
-                    
-                </div>
+            <div class="section-header">
+                <span class="section-label">EXPERTISE</span>
+                <h2 class="section-title">Mes Compétences.</h2>
             </div>
-        </div>
-    </section>
-
-    <!-- ===== PROJECTS SECTION ===== -->
-    <section class="projects" id="projects">
-        <div class="container">
-            <h2 class="section-title">Mes Projets</h2>
             
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3>Site Vitrine Boulangerie</h3>
-                        <p>Ce projet es tun site vitrine pour une boulangereie réalisé lors de stage de 1ère.
-                            Stack utilisé : HTML/CSS/ JavaScript avec l'aide de Bootstrap
-
-                        </p>
-                        <a href="#" class="project-link">Voir le projet →</a>
+            <div class="skills-content">
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <span class="skill-icon">⚛️</span>
+                        <span class="skill-name">React / Next.js</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">✨</span>
+                        <span class="skill-name">JavaScript / TypeScript</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🚀</span>
+                        <span class="skill-name">Node.js / Express</span>
+                    </div>
+                    <div class="skill-card">
+                        <span class="skill-icon">🎨</span>
+                        <span class="skill-name">HTML / CSS</span>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <span class="skill-icon">💾</span>
+                        <span class="skill-name">Base de données (SQL, Supabase)</span>
                     </div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3>Plateforme de Jeux automobile</h3>
-                        <p>Ce projet est née de ma passion pour la F1. J'ai voulu s'avoir si c'etait possible avec une souris de réaliser le record du monde du pit stop le plus rapide </p>
-                        <a href="#" class="project-link">Voir le projet →</a>
+                <div class="skills-tools">
+                    <div class="tools-header">
+                        <div class="tools-divider"></div>
+                        <span class="tools-title">Outils & Technologies</span>
+                    </div>
+                    <div class="tools-grid">
+                        <span class="tool-badge">Windows</span>
+                        <span class="tool-badge">Linux</span>
+                        <span class="tool-badge">VS code</span>
+                        <span class="tool-badge">Figma</span>
+                        <span class="tool-badge">Git/GitHub</span>
+                        <span class="tool-badge">Microsoft Office</span>
+                        <span class="tool-badge">Google Workspace</span>
+                       
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3>Site renault sport </h3>
-                        <p>Ce projet est un site où sont réunis tout le modèle fabrique par renault sport en racontant toute son histoire.</p>
-                        <a href="#" class="project-link">Voir le projet →</a>
-                    </div>
-            </div>
-        </div>
-    </section>
-
-    
-    <!-- ===== CONTACT SECTION / FORM ===== -->
+            </section>
     <section class="contact" id="contact">
         <div class="container">
-            <h2>Me Contacter</h2>
-            
-            <form class="contact-form" id="contactForm">
-                <div class="form-group">
-                    <label for="name">Votre nom</label>
-                    <input type="text" id="name" name="name" required>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-label">CONTACT</span>
+                        <h2 class="section-title">Contactez-moi</h2>
+                    </div>
+                    
+                    
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <a href="mailto:quentin.oudin.95@gmail.com" class="contact-icon">✉️</a>
+                            <a href="mailto:quentin.oudin.95@gmail.com">quentin.oudin.95@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <a href="tel:+33666458735" class="contact-icon">📞</a>
+                            <a href="tel:+33666458735">+33 6 65 45 87 35</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Ile de France, France</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/quentinoudin" target="_blank" rel="noopener" class="social-icon" title="LinkedIn">
+                            <img src="image/logo_reseaux_sociaux_pro/linkedin.png" alt="LinkedIn">
+                        </a>
+                        <a href="https://github.com/quentinoudin" target="_blank" rel="noopener" class="social-icon" title="GitHub">
+                            <img src="image/logo_reseaux_sociaux_pro/github.png" alt="GitHub">
+                        </a>
+                    </div>
                 </div>
 
-                <div class="form-group">
-                    <label for="email">Votre email</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
+                <form class="contact-form" id="contactForm">
+                    <h3>Envoyez-moi un message</h3>
+                    
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    </div>
 
-                <div class="form-group">
-                    <label for="message">Votre message</label>
-                    <textarea id="message" name="message" required></textarea>
-                </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Votre email" required>
+                    </div>
 
-                <button type="submit" class="submit-button cta-button">Envoyer</button>
-            </form>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Votre message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">Envoyer le message</button>
+                </form>
+            </div>
         </div>
     </section>
 
     <script>
+        // ===== SCROLL VELOCITY CONTROLLED ANIMATION =====
+        const velocityLines = document.querySelector('.velocity-lines');
+        let lastScrollY = 0;
+        let scrollVelocity = 0;
+        let animationSpeed = 15;
+        let decelerationRate = 0.92;
+
+        window.addEventListener('scroll', () => {
+            const currentScrollY = window.scrollY;
+            scrollVelocity = Math.abs(currentScrollY - lastScrollY);
+            lastScrollY = currentScrollY;
+
+            animationSpeed = Math.max(0.3, Math.min(15, 15 - (scrollVelocity / 1.5)));
+            velocityLines.style.animationDuration = animationSpeed + 's';
+
+            updateActiveNavLink();
+        });
+
+        setInterval(() => {
+            scrollVelocity *= decelerationRate;
+            
+            if (scrollVelocity > 0.1) {
+                animationSpeed = Math.max(0.3, Math.min(15, 15 - (scrollVelocity / 1.5)));
+                velocityLines.style.animationDuration = animationSpeed + 's';
+            }
+        }, 30);
+
+        // ===== ACTIVE NAV LINK =====
+        function updateActiveNavLink() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        // ===== PROJECT FILTER =====
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+                
+                // Update active button
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                // Filter projects
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    
+                    if (filter === 'tous' || category === filter) {
+                        card.style.display = 'flex';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                        }, 10);
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // ===== CONTACT FORM =====
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
@@ -190,36 +398,243 @@ Vous cherchez un développeur capable de voir au-delà des lignes de code ? Disc
             window.location.href = `mailto:quentin.oudin@hetic.eu?subject=${encodeURIComponent(subject)}&body=${body}`;
         });
 
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
     </script>
 
-    <!-- ===== FOOTER ===== -->
+    <script>
+        // ===== SPEED CURSOR EFFECT - RACING CAR TOP-DOWN VIEW =====
+        const speedCanvas = document.getElementById('speedCursor');
+        if (speedCanvas) {
+            const ctx = speedCanvas.getContext('2d');
+            speedCanvas.width = window.innerWidth;
+            speedCanvas.height = window.innerHeight;
+
+            let mouse = { x: 0, y: 0 };
+            let velocity = { x: 0, y: 0 };
+            let prevMouse = { x: 0, y: 0 };
+            let driftMarks = [];
+            let speedHistory = 0;
+            let isOnProjectCard = false;
+
+            window.addEventListener('mousemove', (e) => {
+                // Vérifier si la souris est sur une carte de projet
+                const elementUnderMouse = document.elementFromPoint(e.clientX, e.clientY);
+                isOnProjectCard = elementUnderMouse?.closest('.project-card') !== null;
+
+                prevMouse.x = mouse.x;
+                prevMouse.y = mouse.y;
+                mouse.x = e.clientX;
+                mouse.y = e.clientY;
+
+                velocity.x = mouse.x - prevMouse.x;
+                velocity.y = mouse.y - prevMouse.y;
+
+                const speed = Math.sqrt(velocity.x ** 2 + velocity.y ** 2);
+                speedHistory = speed;
+
+                // Marques de dérive
+                if (speed > 2 && !isOnProjectCard) {
+                    driftMarks.push({
+                        x: mouse.x,
+                        y: mouse.y,
+                        life: 1,
+                        angle: Math.atan2(velocity.y, velocity.x)
+                    });
+                }
+
+                if (driftMarks.length > 10) {
+                    driftMarks.shift();
+                }
+            });
+
+            function drawCar(x, y, angle, speed) {
+                ctx.save();
+                ctx.translate(x, y);
+                ctx.rotate(angle);
+
+                const carLength = 30;
+                const carWidth = 16;
+
+                // Carrosserie principale (rouge F1)
+                ctx.fillStyle = 'rgba(255, 107, 107, 1)';
+                ctx.beginPath();
+                ctx.moveTo(carLength / 2, -carWidth / 2);
+                ctx.lineTo(carLength / 2, carWidth / 2);
+                ctx.lineTo(-carLength / 4, carWidth / 2 + 3);
+                ctx.lineTo(-carLength / 2, 0);
+                ctx.lineTo(-carLength / 4, -carWidth / 2 - 3);
+                ctx.closePath();
+                ctx.fill();
+
+                // Aileron avant (nez)
+                ctx.fillStyle = 'rgba(255, 150, 0, 0.8)';
+                ctx.fillRect(carLength / 2 - 2, -carWidth / 2 - 5, 5, carWidth + 10);
+
+                // Cockpit/Canopy
+                ctx.fillStyle = 'rgba(100, 100, 100, 0.7)';
+                ctx.beginPath();
+                ctx.ellipse(carLength / 4, 0, carLength / 6, carWidth / 3, 0, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Roues avant gauche
+                ctx.fillStyle = 'rgba(30, 30, 30, 1)';
+                ctx.beginPath();
+                ctx.ellipse(carLength / 3, -carWidth / 2 - 2, 4, 6, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = 'rgba(255, 200, 0, 0.8)';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+
+                // Roues avant droit
+                ctx.fillStyle = 'rgba(30, 30, 30, 1)';
+                ctx.beginPath();
+                ctx.ellipse(carLength / 3, carWidth / 2 + 2, 4, 6, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = 'rgba(255, 200, 0, 0.8)';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+
+                // Roues arrière gauche
+                ctx.fillStyle = 'rgba(30, 30, 30, 1)';
+                ctx.beginPath();
+                ctx.ellipse(-carLength / 3, -carWidth / 2 - 2, 4, 6, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = 'rgba(255, 200, 0, 0.6)';
+                ctx.lineWidth = 1;
+                ctx.stroke();
+
+                // Roues arrière droit
+                ctx.fillStyle = 'rgba(30, 30, 30, 1)';
+                ctx.beginPath();
+                ctx.ellipse(-carLength / 3, carWidth / 2 + 2, 4, 6, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = 'rgba(255, 200, 0, 0.6)';
+                ctx.lineWidth = 1;
+                ctx.stroke();
+
+                // Aileron arrière (très important en F1)
+                if (speed > 1) {
+                    ctx.fillStyle = `rgba(255, 200, 0, ${0.4 + speed * 0.1})`;
+                    ctx.fillRect(-carLength / 2 - 8, -carWidth / 2 - 8, 6, carWidth + 16);
+                    ctx.fillRect(-carLength / 2 - 5, -carWidth / 2 - 10, 3, carWidth + 20);
+                }
+
+                ctx.restore();
+            }
+
+            function animateCursor() {
+                requestAnimationFrame(animateCursor);
+
+                ctx.clearRect(0, 0, speedCanvas.width, speedCanvas.height);
+
+                // Ne rien dessiner si on est sur une carte de projet
+                if (isOnProjectCard) {
+                    return;
+                }
+
+                const speed = speedHistory;
+                const angle = Math.atan2(velocity.y, velocity.x);
+
+                // Dessiner les marques de dérive
+                driftMarks = driftMarks.filter(mark => mark.life > 0);
+                driftMarks.forEach((mark) => {
+                    mark.life -= 0.05;
+                    const alpha = mark.life * 0.5;
+
+                    ctx.fillStyle = `rgba(50, 50, 50, ${alpha})`;
+                    ctx.beginPath();
+                    ctx.ellipse(mark.x, mark.y - 8, 6, 4, mark.angle, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    ctx.beginPath();
+                    ctx.ellipse(mark.x, mark.y + 8, 6, 4, mark.angle, 0, Math.PI * 2);
+                    ctx.fill();
+                });
+
+                // Dessiner la voiture (vue du dessus)
+                drawCar(mouse.x, mouse.y, angle, speed);
+            }
+
+            animateCursor();
+
+            window.addEventListener('resize', () => {
+                speedCanvas.width = window.innerWidth;
+                speedCanvas.height = window.innerHeight;
+            });
+
+            window.addEventListener('mouseleave', () => {
+                driftMarks = [];
+            });
+        }
+    </script>
+
+</body>
+</html>
     <footer>
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>À propos</h3>
-                    <p>[Une courte phrase sur vous et votre domaine]</p>
+                    <p>Développeur Full Stack passionné par les performances web et l'expérience utilisateur.</p>
                 </div>
 
                 <div class="footer-section">
-                    <h3>Liens rapides</h3>
-                    <p><a href="#about" class="footer-link">À propos</a></p>
-                    <p><a href="#projects" class="footer-link">Projets</a></p>
-                    <p><a href="#contact" class="footer-link">Contact</a></p>
+                    <h3>Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#projects">Projets</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
                 </div>
 
                 <div class="footer-section">
                     <h3>Suivez-moi</h3>
                     <div class="social-links">
-                        <a class="logo_reseaux_sociaux_pro" href="https://www.linkedin.com/in/quentinoudin" target="_blank" rel="noopener"><img src="/image/logo_reseaux_sociaux_pro/linkedid.png" alt="logolinkedid"></a>
-                        <a class="logo_reseaux_sociaux_pro" href="https://github.com/quentinoudin" target="_blank" rel="noopener"><img src="/image/logo_reseaux_sociaux_pro/github.png" alt="logoGitHub"></a>
-                       
+                        <a href="https://www.linkedin.com/in/quentinoudin" target="_blank" rel="noopener" title="LinkedIn">
+                            <img src="image/logo_reseaux_sociaux_pro/linkedid.png" alt="LinkedIn">
+                        </a>
+                        <a href="https://github.com/quentinoudin" target="_blank" rel="noopener" title="GitHub">
+                            <img src="image/logo_reseaux_sociaux_pro/github.png" alt="GitHub">
+                        </a>
                     </div>
-                </div
+                </div>
             </div>
 
-            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Quentin OUDIN. Tous droits réservés.</p>
+            </div>
+        </div>
     </footer>
+
+    <script>
+        // Contrôler la lecture des vidéos au survol
+        const projectVideos = document.querySelectorAll('.project-video');
+        
+        projectVideos.forEach(video => {
+            const projectMedia = video.closest('.project-media');
+            
+            projectMedia.addEventListener('mouseenter', () => {
+                video.play();
+            });
+            
+            projectMedia.addEventListener('mouseleave', () => {
+                video.pause();
+                video.currentTime = 0; // Réinitialise au début
+            });
+        });
+    </script>
 
 </body>
 </html>
