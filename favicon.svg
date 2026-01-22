@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .letter { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 70px; fill: #00d4ff; }
+      .bg { fill: #1a1a1a; }
+    </style>
+  </defs>
+  <rect class="bg" width="100" height="100" rx="15"/>
+  <text class="letter" x="50" y="75" text-anchor="middle">Q</text>
+</svg>

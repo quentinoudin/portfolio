@@ -66,3 +66,21 @@ window.addEventListener('resize', () => {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 });
+
+
+        // Contrôler la lecture des vidéos au survol
+        const projectVideos = document.querySelectorAll('.project-video');
+        
+        projectVideos.forEach(video => {
+            const projectMedia = video.closest('.project-media');
+            
+            projectMedia.addEventListener('mouseenter', () => {
+                video.play();
+            });
+            
+            projectMedia.addEventListener('mouseleave', () => {
+                video.pause();
+                video.currentTime = 0; // Réinitialise au début
+            });
+        });
+    </>
